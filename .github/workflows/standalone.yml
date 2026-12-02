@@ -2,6 +2,7 @@ name: Standalone executables
 
 on:
   push:
+    branches: [test/standalone]
     tags: ['v*']
   pull_request:
   workflow_dispatch:
